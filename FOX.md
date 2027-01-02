@@ -220,3 +220,99 @@ https://github.com/sickn33/agentic-awesome-skills
 قاعدة أخيرة: كل التعامل مجاني فقط، أي حاجة مدفوعة مش مطلوبة. أي مهارة من أي لينك تتفحص بمهارة رقم واحد قبل استخدامها، والمكتبة الضخمة بالذات فحص كامل بجميع أدوات الكوكتيل. استخدم المهارات فعليًا وأثبت ده، وما تقولش استخدمتها وانت مكبر دماغك.
 
 قاعدة إضافية مؤكدة: قبل أي شغل، افتح مهارة المجال المناسبة من الكوكتيل واذكر استخدمت منها إيه فعلًا، ولا تدّعِ استخدام مهارة لم تستخدمها. وكل الردود على FOX تكون برسالة صوتية دائمًا، والكتابة فقط للروابط والملفات.
+
+
+==================================================
+# إضافة Infology للموشن والمونتاج — بعد الـ35
+الحساب النهائي بعد فحص ملفات MD المنزلة سطرًا سطرًا: 35 مهارة FOX الأصلية فوق زي ما هي من غير تغيير + 73 مهارة Infology مفحوصة بعدها = 108. اتفحص 76 ملف MD منزّل من https://infology-skills.pages.dev/ ؛ اتشالت 3 منهم: bang-motion (مسارات Higgsfield/After Effects المدفوعة وملفات خارجية)، وhyperframes-slideshow (مكررة HyperFrames + usage beacon مرتبط بالحساب)، وmotion-glass (خط beIN الملكية بلا ترخيص واضح). واتشال كل اللي كان في قائمة المرجع السابقة وملفه ما اتفحصش سطرًا سطرًا، ومنه GRD وGitHub غير المنزلة، بقاعدة FOX: أي مدفوع أو مشكوك يتشال حتى لو العدد صغّر. مستبعدات سابقة ثابتة: hyperframes مكررة، وai-video-generation وheygen-avatar وvideo-use وghost-editor لمدفوع/API، وremotion-best-practices وremotion-data-viz لترخيص Remotion المشروط.
+نتيجة فحص الـ73: لا تعليمات خبيثة ولا طلب دفع/كريديت/API key في الملفات. أدواتها مجانية: FFmpeg، وPlaywright/Chromium، وخطوط Google Fonts، وWhisper المحلي فقط عند الحاجة لتوقيت الكلمات — ممنوع أي API مدفوع. تنبيه ترخيص بصراحة: ملفات موقع Infology دي ما فيهاش سطر ترخيص داخل MD؛ فهي مرجع بأسماء ووصف ومصدر فقط في الوثيقة دي، وممنوع إعادة نشر ملفاتها نفسها أو تثبيتها قبل فحص مهارة رقم 1 والتأكد من الترخيص من المصدر. أي مهارة يظهر فيها دفع أو شك بعد كده تتشال فورًا.
+الترتيب بالأولوية لشغل FOX: مونتاج، كابشن، إعلانات، شرح، موشن، قصص، بيانات.
+
+## مونتاج
+36. قص السكتات · Silence Cutter (silence-cutter) — يكتشف السكتات في الكلام ويقصها، ويسيب نفس طبيعي بين الجمل المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+37. البانش إن · Punch-in Zoom (punch-in-zoom) — زووم مفاجئ على وش المتحدث في الجملة المهمة، من غير كاميرا تانية المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+38. تحويل لرأسي · Vertical Reframe (vertical-reframe) — يحوّل الفيديو الأفقي لرأسي 9:16 بخلفية ضبابية أو قص ذكي المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+39. تغيير السرعة · Speed Ramp (speed-ramp) — يسرّع اللقطة ويبطّئها عند اللحظة المهمة، والصوت متزامن المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+40. المتحدث في الركن · Corner Presenter (corner-presenter) — يحط المتحدث في دائرة في ركن تسجيل الشاشة بإطار ملون المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+41. التلوين السينمائي · Cinematic Grade (cinematic-grade) — أربع لوكات جاهزة: سينمائي ودافئ وبارد وأبيض وأسود، مع شريطين المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+42. المونتاج على الإيقاع · Beat Cut (beat-cut) — يقطع بين لقطاتك مع نبضات الموسيقى بالظبط المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+43. خفض الموسيقى وقت الكلام · Music Ducking (music-ducking) — الموسيقى تنزل لوحدها لما حد يتكلم وترجع في السكوت، ومستوى الصوت قريب من ‎-14 LUFS المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+44. الفصول وشريط التقدم · Chapters Bar (chapters-bar) — شريط تقدّم بفواصل، وعنوان لكل فصل، وفصول محفوظة داخل الملف المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+45. تجميد وتعريف · Freeze Intro (freeze-intro) — اللقطة تقف، والخلفية تهدى، واسم الشخص أو الشيء يظهر كبير المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+46. الانتقالات · Transition Pack (transition-pack) — يربط مقاطعك بانتقالات انزلاق ودائرة وشرائح وغيرها، والصوت يذوب معاها المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+47. الفيلم القديم · Vintage Film (vintage-film) — شكل شريط قديم: 4:3 وحبيبات واهتزاز بسيط وألوان دافية وصوت ضيق المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+48. قبل وبعد · Before / After Wipe (before-after-wipe) — خط أبيض يمشي بين نسختين من نفس اللقطة ويوضّح الفرق المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+49. الشاشة الخضراء · Green Screen Key (green-screen-key) — يشيل الخلفية الخضراء، وينضّف الحواف، ويحط خلفية جديدة بعمق المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+50. حركة الصور · Ken Burns Photos (ken-burns-photos) — يحوّل صور ثابتة لفيديو بزووم وحركة ناعمة وذوبان المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+51. الشاشة المقسومة · Split Screen (split-screen) — يعرض مقطعين أو أربعة جنب بعض بفواصل بيضاء وصوت المقطع الأول المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+52. تثبيت الاهتزاز · Stabilizer (stabilizer) — يهدّي اهتزاز الإيد في لقطات الموبايل على مرحلتين المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+53. نسخ كل المنصات · Export Pack (export-pack) — من ملف واحد: نسخة يوتيوب ونسخة ريلز ومنشور مربع وصورة غلاف المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+54. البوميرانج · Boomerang Loop (boomerang-loop) — لحظة قصيرة تروح وترجع في لوب ناعم المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+55. المدينة المصغّرة · Tilt-Shift Miniature (tilt-shift-miniature) — يخلّي لقطة من فوق تبان كأنها مجسم لعبة المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+56. المرايا · Mirror Kaleidoscope (mirror-kaleidoscope) — يحوّل أي لقطة لنمط متماثل يدور، لفواصل وأغاني المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+57. تسريب الضوء · Light Leak (light-leak) — ضوء برتقالي دافي يعدّي على اللقطة زي أفلام الكاميرات القديمة المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+58. ضربة الجليتش · Glitch Hit (glitch-hit) — انفصال ألوان 0.2 ثانية على ضربة موسيقى أو قطع المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+59. شاشة التصوير · Camera HUD (camera-hud) — إطار كاميرا بعلامة تسجيل ووقت يعدّ، لمشاهد الكواليس المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+60. موجة البودكاست · Podcast Audiogram (podcast-audiogram) — يحوّل مقطع صوت وصورة غلاف لفيديو بموجة صوت المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+61. إخفاء منطقة · Hide Area (hide-area) — يبكسل لوحة عربية أو رقم أو وش في وقت محدد المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+62. التايم لابس · Smooth Timelapse (smooth-timelapse) — يسرّع لقطة طويلة ويدمج الإطارات فتبان الحركة ناعمة المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+63. لون واحد · Color Pop (color-pop) — كل حاجة أبيض وأسود ما عدا لون واحد تختاره المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+64. اختيار الغلاف · Thumbnail Picker (thumbnail-picker) — يطلّع لوحة لقطات لكل الفيديو وأوضح 5 إطارات للغلاف المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+65. رسم رصاص · Pencil Sketch (pencil-sketch) — يحوّل اللقطة لرسم خطوط متحركة بإيقاع رسوم اليد المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+
+## كابشن وتايبوجرافي
+66. كابشن الكلمة الحالية · Active-Word Captions (active-word-captions) — كابشن عربي سليم يلوّن الكلمة اللي بتتقال دلوقتي المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+67. التايبوجرافي الحركي · Kinetic Type (kinetic-type) — كلمات ضخمة تملأ الشاشة وتضرب مع الصوت، ولون الخلفية يتغير مع كل كلمة المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+68. شريط الاسم · Lower Third (lower-third) — شريط اسم ووظيفة يدخل من اليمين ويخرج بهدوء، بالعربي السليم المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+69. حبر الخط العربي · Ink Calligraphy (ink-calligraphy) — فرشة تمسح الورق فتطلع كلمة عربية بحبر أسود ورذاذ المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+70. لوحة الإقلاع · Split-Flap Board (split-flap-board) — حروف تقلب زي لوحات المطار القديمة وتستقر على الكلمات المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+71. الجليتش · Glitch Title (glitch-title) — عنوان ينكسر لألوان وشرائح لحظات قصيرة ويرجع ثابت المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+
+## إعلانات ومنتجات
+72. بطاقة المنتج · Product Spin (product-spin) — منتجك يقع في النص ويلف، والمميزات تطلع بخطوط منه المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+73. احتفال وتهنئة · Celebration Burst (celebration-burst) — أعلام زينة وكونفيتي وكلمة تهنئة كبيرة لأي مناسبة المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+
+## شرح وتعليم
+74. ديمو الواجهة · UI Cursor Demo (ui-cursor-demo) — ماوس يتحرك داخل تطبيقك، والكاميرا تقرّب على الزرار لحظة الضغط المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+75. سبورة الطباشير · Chalkboard Lesson (chalkboard-lesson) — مسألة تتحل خطوة خطوة على سبورة خضراء مع الرسم المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+76. المخطط الهندسي · Blueprint Draw (blueprint-draw) — قلم يرسم مخطط أبيض على ورق أزرق، وبعده تظهر المقاسات المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+77. الخط الزمني · History Timeline (history-timeline) — كاميرا تمشي على خط زمني وتقف عند كل حدث ببطاقته وأيقونته المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+78. سؤال المسابقة · Quiz Show (quiz-show) — سؤال بأربع إجابات وعدّاد وقت، وبعده الإجابة الصح باحتفال المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+79. المدينة الأيزومترية · Isometric Build (isometric-build) — مكعبات أيزومترية تنبني قطعة قطعة وبينها حركة، لشرح الأنظمة والعمليات المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+80. محرر الكود · Code Typing (code-typing) — كود ينكتب حرف حرف بألوانه، وسطر مهم يتظلل بشرح عربي المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+81. العدّ التنازلي · Countdown List (countdown-list) — قائمة أفضل النصايح برقم ضخم ولون جديد لكل بند المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+82. How It's Made — كيف صُنعت (هندسة الأنيميشن) (how-its-made) — أسلوب «كيف صُنعت» الهندسي: شرح بصري متحرك يفكك طريقة صناعة الشيء خطوة خطوة، كأنك داخل مصنع أو مختبر. المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+83. خريطة المترو · Metro Map (metro-map) — خطوات أي مشروع كمحطات على خطوط مترو ملوّنة، وقطر يمشي بينها المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+84. المتاهة · Maze Solver (maze-solver) — خط أحمر يلاقي طريقه في متاهة ويوصل لنجمة، لفكرة حل المشكلات المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+85. الوصفة من فوق · Overhead Recipe (overhead-recipe) — طبق من فوق والمكونات تقع عليه مع كل خطوة المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+86. فاتورة الأرقام · Receipt Print (receipt-print) — طابعة تطبع فاتورة بالأرقام سطر سطر وتنتهي بإجمالي المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+
+## موشن جرافيك
+87. كشف الشعار · Logo Reveal (logo-reveal) — خطوط إنشائية ترسم أساس الشعار، وبعدها الشكل يتجمّع والاسم يطلع المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+88. الأشكال السائلة · Liquid Shapes (liquid-shapes) — أشكال عضوية ملوّنة تتموّج وتلتف حوالين العنوان، مناسبة للافتتاحيات المرحة المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+89. كلمة من جزيئات · Particle Word (particle-word) — آلاف النقاط الملونة تتجمّع وتكتب كلمة، وبعدها تتبعثر المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+90. الزخرفة الإسلامية · Islamic Geometry (islamic-geometry) — نجوم ثمانية تترسم وتتشابك حوالين تهنئة أو عنوان المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+91. التطريز · Embroidery Stitch (embroidery-stitch) — إبرة تطرّز زهرة وكلمة غرزة غرزة على قماش كتان المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+92. من الفجر لليل · Day to Night (day-to-night) — يوم كامل يعدّي على مدينة: الشمس والقمر والشبابيك والساعة المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+93. لعبة البكسل · 8-bit Game (8-bit-game) — عالم لعبة قديم: شخصية تجري وتقفز، والنقاط بتزيد مع كل معلومة المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+94. طباعة الريزو · Riso Print (riso-print) — أشكال هندسية بلونين متداخلين ونقاط طباعة، زي بوستر مهرجان المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+95. التلفزيون القديم · Retro TV Ident (retro-tv-ident) — تلفزيون خشب ينوّر، وتشويش، وبعده فاصل قناة بأقواس ملوّنة المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+96. المدارات · Orbit System (orbit-system) — أجسام تدور حوالين مركز بعمق حقيقي، للفضاء أو لأي فكرة حوالين محور المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+97. الجريدة الدوّارة · Spinning Paper (spinning-paper) — جريدة تلف وتقف، والعنوان يتظلل والخبر يتحوّط بقلم أحمر المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+98. الأوريجامي · Origami Fold (origami-fold) — ورقة مربعة تتطوي خطوة خطوة وتتحول لطائر يرفرف المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+99. الكتاب المجسم · Pop-up Book (pop-up-book) — كتاب يتفتح وتقف منه قلعة وشجر وسحاب من ورق المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+
+## قصص وأنيميشن
+100. قصة الشات · Chat Story (chat-story) — محادثة رأسية تظهر رسالة رسالة بمؤشر كتابة، وتنتهي بمفاجأة المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+101. مسرح الورق · Paper Theatre (paper-theatre) — طبقات ورق مقصوص بظلال حقيقية تتحرك بعمق، للحكايات والأطفال المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+102. لافتة النيون · Neon Sign (neon-sign) — لافتة ترعش وتنوّر على حيطة طوب، للسهرات والعروض والافتتاحيات المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+
+## بيانات وخرائط ورياضة
+103. سباق الأعمدة · Bar Chart Race (bar-chart-race) — أعمدة أفقية تتسابق وتبدّل ترتيبها مع مرور السنين المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+104. قصة الخط البياني · Line Story (line-story) — خط بياني يترسم مع التعليق ويقف عند اللحظة المهمة ويسمّيها المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+105. الدائرة المقسّمة · Donut Breakdown (donut-breakdown) — دائرة تتقسّم لنسب، وكل جزء يبرز مع اسمه ورقمه المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+106. خريطة الرحلة · Route Map (route-map) — مسار متقطع يترسم بين نقطتين وطائرة تمشي عليه، ومعاه المسافة المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+107. لوحة المباراة · Match Stats (match-stats) — نتيجة وإحصائيات فريقين تتقابل من نص الملعب المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+108. مقارنة الأحجام · Size Comparison (size-comparison) — الكاميرا تبعد وتبعد وتكشف كل مرة حاجة أكبر بنفس المقياس المصدر: Infology https://infology-skills.pages.dev/ . مجاني الأدوات؛ قبل الاستخدام فحص رقم 1 وترخيص المصدر.
+
+قاعدة الإضافة: الـ35 الأصلية هي الأساس والأولوية، ومهارات Infology بعدها للموشن والمونتاج فقط. المجاني فقط، ومفيش تثبيت أو تشغيل من غير فحص دقيق وموافقة FOX عند الحاجة.
